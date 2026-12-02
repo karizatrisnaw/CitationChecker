@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+DFA_Dapus_lama.json
+*.zip
+
+cadangan_sebelum_and/

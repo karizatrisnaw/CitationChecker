@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IEEE Citation Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="header">
+    <p class="kelompok">KELOMPOK 3</p>
+    <h1>IEEE Citation Checker</h1>
+    <p class="tagline">Pemeriksa penulisan sitasi dalam teks dan daftar pustaka.</p>
+  </header>
+
+  <main class="page">
+    <section class="top">
+      <div class="kiri">
+      <div class="card form-card">
+        <div class="blok">
+          <h2>Teks Sitasi</h2>
+          <textarea id="teks-sitasi" rows="3" spellcheck="false" placeholder="Contoh [1]"></textarea>
+          <div class="aksi">
+            <button type="button" class="btn-utama" id="cek-sitasi">Cek Validasi</button>
+            <button type="button" class="btn-hapus" id="hapus-sitasi">Hapus</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card form-card">
+        <div class="blok">
+          <h2>Daftar Pustaka</h2>
+          <textarea id="teks-dapus" rows="3" spellcheck="false" placeholder="Contoh: [1] A. B. Jeno, “Sukses di Usia Muda,” Jurnal Kaya, vol. 5, no. 2, pp. 10-15, 2026."></textarea>
+          <div class="aksi">
+            <button type="button" class="btn-utama" id="cek-dapus">Cek Validasi</button>
+            <button type="button" class="btn-hapus" id="hapus-dapus">Hapus</button>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <aside class="card simbol-card">
+        <h2>Daftar Simbol</h2>
+        <table class="tabel-simbol">
+          <thead>
+            <tr><th>Simbol</th><th>Keterangan</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="badge">[</span></td><td>Kurung siku buka</td></tr>
+            <tr><td><span class="badge">]</span></td><td>Kurung siku tutup</td></tr>
+            <tr><td><span class="badge">b</span></td><td>Angka 0</td></tr>
+            <tr><td><span class="badge">d</span></td><td>Angka 1-9</td></tr>
+            <tr><td><span class="badge">L</span></td><td>Huruf (a-z, A-Z)</td></tr>
+            <tr><td><span class="badge">s</span></td><td>Spasi</td></tr>
+            <tr><td><span class="badge">k</span></td><td>Tanda titik</td></tr>
+            <tr><td><span class="badge">c</span></td><td>Tanda koma</td></tr>
+            <tr><td><span class="badge">-</span></td><td>Tanda hubung</td></tr>
+            <tr><td><span class="badge">a</span></td><td>Tanda kurung buka (</td></tr>
+            <tr><td><span class="badge">j</span></td><td>Tanda kurung tutup )</td></tr>
+            <tr><td><span class="badge">n</span></td><td>Tanda petik</td></tr>
+            <tr><td><span class="badge">h</span></td><td>Halaman (pp)</td></tr>
+            <tr><td><span class="badge">v</span></td><td>Vol</td></tr>
+            <tr><td><span class="badge">m</span></td><td>Nomor (no)</td></tr>
+            <tr><td><span class="badge">z</span></td><td>Kata and (antarpenulis)</td></tr>
+          </tbody>
+        </table>
+      </aside>
+    </section>
+
+    <section class="hasil-row">
+      <div class="card hasil-card">
+        <h2>Hasil Validasi Sitasi</h2>
+        <div class="tabel-wrap" id="wrap-sitasi">
+          <table class="tabel-jejak">
+            <thead>
+              <tr>
+                <th>Langkah</th>
+                <th>Karakter</th>
+                <th>Simbol</th>
+                <th>Dari State</th>
+                <th>Ke State</th>
+              </tr>
+            </thead>
+            <tbody id="jejak-sitasi"></tbody>
+          </table>
+        </div>
+        <div class="status-bar">
+          <span id="status-sitasi" class="pill" hidden></span>
+        </div>
+      </div>
+
+      <div class="card hasil-card">
+        <h2>Hasil Validasi Daftar Pustaka</h2>
+        <div class="tabel-wrap" id="wrap-dapus">
+          <table class="tabel-jejak">
+            <thead>
+              <tr>
+                <th>Langkah</th>
+                <th>Karakter</th>
+                <th>Simbol</th>
+                <th>Dari State</th>
+                <th>Ke State</th>
+              </tr>
+            </thead>
+            <tbody id="jejak-dapus"></tbody>
+          </table>
+        </div>
+        <div class="status-bar">
+          <span id="status-dapus" class="pill" hidden></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

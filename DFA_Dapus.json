@@ -1,0 +1,6576 @@
+{
+  "name": "DFA Daftar Pustaka (Minimal, 63 state)",
+  "type": "DFA",
+  "alphabet": [
+    "[",
+    "]",
+    "-",
+    "L",
+    "s",
+    "k",
+    "c",
+    "z",
+    "n",
+    "v",
+    "m",
+    "h",
+    "d",
+    "b"
+  ],
+  "states": [
+    {
+      "id": "q0",
+      "label": "q0",
+      "isStart": true,
+      "isAccept": false
+    },
+    {
+      "id": "q1",
+      "label": "q1",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q2",
+      "label": "q2",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q3",
+      "label": "q3",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q4",
+      "label": "q4",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q5",
+      "label": "q5",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q6",
+      "label": "q6",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q7",
+      "label": "q7",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q8",
+      "label": "q8",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q9",
+      "label": "q9",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q10",
+      "label": "q10",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q11",
+      "label": "q11",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q12",
+      "label": "q12",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q13",
+      "label": "q13",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q14",
+      "label": "q14",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q15",
+      "label": "q15",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q16",
+      "label": "q16",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q17",
+      "label": "q17",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q18",
+      "label": "q18",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q19",
+      "label": "q19",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q20",
+      "label": "q20",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q21",
+      "label": "q21",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q22",
+      "label": "q22",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q23",
+      "label": "q23",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q24",
+      "label": "q24",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q25",
+      "label": "q25",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q26",
+      "label": "q26",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q27",
+      "label": "q27",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q28",
+      "label": "q28",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q29",
+      "label": "q29",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q30",
+      "label": "q30",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q31",
+      "label": "q31",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q32",
+      "label": "q32",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q33",
+      "label": "q33",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q34",
+      "label": "q34",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q35",
+      "label": "q35",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q36",
+      "label": "q36",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q37",
+      "label": "q37",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q38",
+      "label": "q38",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q39",
+      "label": "q39",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q40",
+      "label": "q40",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q41",
+      "label": "q41",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q42",
+      "label": "q42",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q43",
+      "label": "q43",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q44",
+      "label": "q44",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q45",
+      "label": "q45",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q46",
+      "label": "q46",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q47",
+      "label": "q47",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q48",
+      "label": "q48",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q49",
+      "label": "q49",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q50",
+      "label": "q50",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q51",
+      "label": "q51",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q52",
+      "label": "q52",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q53",
+      "label": "q53",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q54",
+      "label": "q54",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q55",
+      "label": "q55",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q56",
+      "label": "q56",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q57",
+      "label": "q57",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q58",
+      "label": "q58",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q59",
+      "label": "q59",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q60",
+      "label": "q60",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q61",
+      "label": "q61",
+      "isStart": false,
+      "isAccept": false
+    },
+    {
+      "id": "q62",
+      "label": "q62",
+      "isStart": false,
+      "isAccept": true
+    }
+  ],
+  "transitions": [
+    {
+      "id": "q0-[",
+      "from": "q0",
+      "to": "q2",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-]",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0--",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-L",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-s",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-k",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-c",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-z",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-n",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-v",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-m",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-h",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-d",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q0-b",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-[",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-]",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1--",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-L",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-s",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-k",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-c",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-z",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-n",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-v",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-m",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-h",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-d",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q1-b",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-[",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-]",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2--",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-L",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-s",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-k",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-c",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-z",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-n",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-v",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-m",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-h",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-d",
+      "from": "q2",
+      "to": "q3",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q2-b",
+      "from": "q2",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-[",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-]",
+      "from": "q3",
+      "to": "q4",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3--",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-L",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-s",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-k",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-c",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-z",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-n",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-v",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-m",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-h",
+      "from": "q3",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-d",
+      "from": "q3",
+      "to": "q3",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q3-b",
+      "from": "q3",
+      "to": "q3",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-[",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-]",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4--",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-L",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-s",
+      "from": "q4",
+      "to": "q5",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-k",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-c",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-z",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-n",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-v",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-m",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-h",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-d",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q4-b",
+      "from": "q4",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-[",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-]",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5--",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-L",
+      "from": "q5",
+      "to": "q6",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-s",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-k",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-c",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-z",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-n",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-v",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-m",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-h",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-d",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q5-b",
+      "from": "q5",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-[",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-]",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6--",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-L",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-s",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-k",
+      "from": "q6",
+      "to": "q7",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-c",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-z",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-n",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-v",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-m",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-h",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-d",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q6-b",
+      "from": "q6",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-[",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-]",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7--",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-L",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-s",
+      "from": "q7",
+      "to": "q8",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-k",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-c",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-z",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-n",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-v",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-m",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-h",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-d",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q7-b",
+      "from": "q7",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-[",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-]",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8--",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-L",
+      "from": "q8",
+      "to": "q9",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-s",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-k",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-c",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-z",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-n",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-v",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-m",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-h",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-d",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q8-b",
+      "from": "q8",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-[",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-]",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9--",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-L",
+      "from": "q9",
+      "to": "q10",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-s",
+      "from": "q9",
+      "to": "q11",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-k",
+      "from": "q9",
+      "to": "q7",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-c",
+      "from": "q9",
+      "to": "q12",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-z",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-n",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-v",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-m",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-h",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-d",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q9-b",
+      "from": "q9",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-[",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-]",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10--",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-L",
+      "from": "q10",
+      "to": "q10",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-s",
+      "from": "q10",
+      "to": "q11",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-k",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-c",
+      "from": "q10",
+      "to": "q12",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-z",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-n",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-v",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-m",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-h",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-d",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q10-b",
+      "from": "q10",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-[",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-]",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11--",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-L",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-s",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-k",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-c",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-z",
+      "from": "q11",
+      "to": "q13",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-n",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-v",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-m",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-h",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-d",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q11-b",
+      "from": "q11",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-[",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-]",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12--",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-L",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-s",
+      "from": "q12",
+      "to": "q14",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-k",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-c",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-z",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-n",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-v",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-m",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-h",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-d",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q12-b",
+      "from": "q12",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-[",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-]",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13--",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-L",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-s",
+      "from": "q13",
+      "to": "q15",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-k",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-c",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-z",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-n",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-v",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-m",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-h",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-d",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q13-b",
+      "from": "q13",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-[",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-]",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14--",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-L",
+      "from": "q14",
+      "to": "q16",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-s",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-k",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-c",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-z",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-n",
+      "from": "q14",
+      "to": "q17",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-v",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-m",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-h",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-d",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q14-b",
+      "from": "q14",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-[",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-]",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15--",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-L",
+      "from": "q15",
+      "to": "q18",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-s",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-k",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-c",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-z",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-n",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-v",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-m",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-h",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-d",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q15-b",
+      "from": "q15",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-[",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-]",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16--",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-L",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-s",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-k",
+      "from": "q16",
+      "to": "q19",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-c",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-z",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-n",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-v",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-m",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-h",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-d",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q16-b",
+      "from": "q16",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-[",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-]",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17--",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-L",
+      "from": "q17",
+      "to": "q20",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-s",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-k",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-c",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-z",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-n",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-v",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-m",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-h",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-d",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q17-b",
+      "from": "q17",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-[",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-]",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18--",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-L",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-s",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-k",
+      "from": "q18",
+      "to": "q21",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-c",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-z",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-n",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-v",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-m",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-h",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-d",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q18-b",
+      "from": "q18",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-[",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-]",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19--",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-L",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-s",
+      "from": "q19",
+      "to": "q22",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-k",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-c",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-z",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-n",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-v",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-m",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-h",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-d",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q19-b",
+      "from": "q19",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-[",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-]",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20--",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-L",
+      "from": "q20",
+      "to": "q20",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-s",
+      "from": "q20",
+      "to": "q17",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-k",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-c",
+      "from": "q20",
+      "to": "q23",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-z",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-n",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-v",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-m",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-h",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-d",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q20-b",
+      "from": "q20",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-[",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-]",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21--",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-L",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-s",
+      "from": "q21",
+      "to": "q24",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-k",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-c",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-z",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-n",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-v",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-m",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-h",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-d",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q21-b",
+      "from": "q21",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-[",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-]",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22--",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-L",
+      "from": "q22",
+      "to": "q25",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-s",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-k",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-c",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-z",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-n",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-v",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-m",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-h",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-d",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q22-b",
+      "from": "q22",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-[",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-]",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23--",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-L",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-s",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-k",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-c",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-z",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-n",
+      "from": "q23",
+      "to": "q26",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-v",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-m",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-h",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-d",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q23-b",
+      "from": "q23",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-[",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-]",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24--",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-L",
+      "from": "q24",
+      "to": "q27",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-s",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-k",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-c",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-z",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-n",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-v",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-m",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-h",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-d",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q24-b",
+      "from": "q24",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-[",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-]",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25--",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-L",
+      "from": "q25",
+      "to": "q28",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-s",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-k",
+      "from": "q25",
+      "to": "q19",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-c",
+      "from": "q25",
+      "to": "q29",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-z",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-n",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-v",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-m",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-h",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-d",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q25-b",
+      "from": "q25",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-[",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-]",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26--",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-L",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-s",
+      "from": "q26",
+      "to": "q30",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-k",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-c",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-z",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-n",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-v",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-m",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-h",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-d",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q26-b",
+      "from": "q26",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-[",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-]",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27--",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-L",
+      "from": "q27",
+      "to": "q31",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-s",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-k",
+      "from": "q27",
+      "to": "q21",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-c",
+      "from": "q27",
+      "to": "q32",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-z",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-n",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-v",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-m",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-h",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-d",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q27-b",
+      "from": "q27",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-[",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-]",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28--",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-L",
+      "from": "q28",
+      "to": "q28",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-s",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-k",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-c",
+      "from": "q28",
+      "to": "q29",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-z",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-n",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-v",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-m",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-h",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-d",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q28-b",
+      "from": "q28",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-[",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-]",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29--",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-L",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-s",
+      "from": "q29",
+      "to": "q33",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-k",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-c",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-z",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-n",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-v",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-m",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-h",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-d",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q29-b",
+      "from": "q29",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-[",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-]",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30--",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-L",
+      "from": "q30",
+      "to": "q34",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-s",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-k",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-c",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-z",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-n",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-v",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-m",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-h",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-d",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q30-b",
+      "from": "q30",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-[",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-]",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31--",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-L",
+      "from": "q31",
+      "to": "q31",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-s",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-k",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-c",
+      "from": "q31",
+      "to": "q32",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-z",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-n",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-v",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-m",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-h",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-d",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q31-b",
+      "from": "q31",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-[",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-]",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32--",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-L",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-s",
+      "from": "q32",
+      "to": "q35",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-k",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-c",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-z",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-n",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-v",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-m",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-h",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-d",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q32-b",
+      "from": "q32",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-[",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-]",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33--",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-L",
+      "from": "q33",
+      "to": "q16",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-s",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-k",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-c",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-z",
+      "from": "q33",
+      "to": "q13",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-n",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-v",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-m",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-h",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-d",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q33-b",
+      "from": "q33",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-[",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-]",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34--",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-L",
+      "from": "q34",
+      "to": "q34",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-s",
+      "from": "q34",
+      "to": "q30",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-k",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-c",
+      "from": "q34",
+      "to": "q36",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-z",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-n",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-v",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-m",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-h",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-d",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q34-b",
+      "from": "q34",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-[",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-]",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35--",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-L",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-s",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-k",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-c",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-z",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-n",
+      "from": "q35",
+      "to": "q17",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-v",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-m",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-h",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-d",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q35-b",
+      "from": "q35",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-[",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-]",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36--",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-L",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-s",
+      "from": "q36",
+      "to": "q37",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-k",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-c",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-z",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-n",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-v",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-m",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-h",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-d",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q36-b",
+      "from": "q36",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-[",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-]",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37--",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-L",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-s",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-k",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-c",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-z",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-n",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-v",
+      "from": "q37",
+      "to": "q38",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-m",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-h",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-d",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q37-b",
+      "from": "q37",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-[",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-]",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38--",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-L",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-s",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-k",
+      "from": "q38",
+      "to": "q39",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-c",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-z",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-n",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-v",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-m",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-h",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-d",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q38-b",
+      "from": "q38",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-[",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-]",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39--",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-L",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-s",
+      "from": "q39",
+      "to": "q40",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-k",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-c",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-z",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-n",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-v",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-m",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-h",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-d",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q39-b",
+      "from": "q39",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-[",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-]",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40--",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-L",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-s",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-k",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-c",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-z",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-n",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-v",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-m",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-h",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-d",
+      "from": "q40",
+      "to": "q41",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q40-b",
+      "from": "q40",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-[",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-]",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41--",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-L",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-s",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-k",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-c",
+      "from": "q41",
+      "to": "q42",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-z",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-n",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-v",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-m",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-h",
+      "from": "q41",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-d",
+      "from": "q41",
+      "to": "q41",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q41-b",
+      "from": "q41",
+      "to": "q41",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-[",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-]",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42--",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-L",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-s",
+      "from": "q42",
+      "to": "q43",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-k",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-c",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-z",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-n",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-v",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-m",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-h",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-d",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q42-b",
+      "from": "q42",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-[",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-]",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43--",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-L",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-s",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-k",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-c",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-z",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-n",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-v",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-m",
+      "from": "q43",
+      "to": "q44",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-h",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-d",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q43-b",
+      "from": "q43",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-[",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-]",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44--",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-L",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-s",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-k",
+      "from": "q44",
+      "to": "q45",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-c",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-z",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-n",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-v",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-m",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-h",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-d",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q44-b",
+      "from": "q44",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-[",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-]",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45--",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-L",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-s",
+      "from": "q45",
+      "to": "q46",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-k",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-c",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-z",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-n",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-v",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-m",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-h",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-d",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q45-b",
+      "from": "q45",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-[",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-]",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46--",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-L",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-s",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-k",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-c",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-z",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-n",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-v",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-m",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-h",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-d",
+      "from": "q46",
+      "to": "q47",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q46-b",
+      "from": "q46",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-[",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-]",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47--",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-L",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-s",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-k",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-c",
+      "from": "q47",
+      "to": "q48",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-z",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-n",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-v",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-m",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-h",
+      "from": "q47",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-d",
+      "from": "q47",
+      "to": "q47",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q47-b",
+      "from": "q47",
+      "to": "q47",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-[",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-]",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48--",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-L",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-s",
+      "from": "q48",
+      "to": "q49",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-k",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-c",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-z",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-n",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-v",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-m",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-h",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-d",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q48-b",
+      "from": "q48",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-[",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-]",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49--",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-L",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-s",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-k",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-c",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-z",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-n",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-v",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-m",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-h",
+      "from": "q49",
+      "to": "q50",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-d",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q49-b",
+      "from": "q49",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-[",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-]",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50--",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-L",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-s",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-k",
+      "from": "q50",
+      "to": "q51",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-c",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-z",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-n",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-v",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-m",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-h",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-d",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q50-b",
+      "from": "q50",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-[",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-]",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51--",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-L",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-s",
+      "from": "q51",
+      "to": "q52",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-k",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-c",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-z",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-n",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-v",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-m",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-h",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-d",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q51-b",
+      "from": "q51",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-[",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-]",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52--",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-L",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-s",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-k",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-c",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-z",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-n",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-v",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-m",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-h",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-d",
+      "from": "q52",
+      "to": "q53",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q52-b",
+      "from": "q52",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-[",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-]",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53--",
+      "from": "q53",
+      "to": "q54",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-L",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-s",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-k",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-c",
+      "from": "q53",
+      "to": "q55",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-z",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-n",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-v",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-m",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-h",
+      "from": "q53",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-d",
+      "from": "q53",
+      "to": "q53",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q53-b",
+      "from": "q53",
+      "to": "q53",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-[",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-]",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54--",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-L",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-s",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-k",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-c",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-z",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-n",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-v",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-m",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-h",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-d",
+      "from": "q54",
+      "to": "q56",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q54-b",
+      "from": "q54",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-[",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-]",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55--",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-L",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-s",
+      "from": "q55",
+      "to": "q57",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-k",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-c",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-z",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-n",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-v",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-m",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-h",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-d",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q55-b",
+      "from": "q55",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-[",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-]",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56--",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-L",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-s",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-k",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-c",
+      "from": "q56",
+      "to": "q55",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-z",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-n",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-v",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-m",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-h",
+      "from": "q56",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-d",
+      "from": "q56",
+      "to": "q56",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q56-b",
+      "from": "q56",
+      "to": "q56",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-[",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-]",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57--",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-L",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-s",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-k",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-c",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-z",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-n",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-v",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-m",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-h",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-d",
+      "from": "q57",
+      "to": "q58",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q57-b",
+      "from": "q57",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-[",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-]",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58--",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-L",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-s",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-k",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-c",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-z",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-n",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-v",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-m",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-h",
+      "from": "q58",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-d",
+      "from": "q58",
+      "to": "q59",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q58-b",
+      "from": "q58",
+      "to": "q59",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-[",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-]",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59--",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-L",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-s",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-k",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-c",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-z",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-n",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-v",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-m",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-h",
+      "from": "q59",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-d",
+      "from": "q59",
+      "to": "q60",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q59-b",
+      "from": "q59",
+      "to": "q60",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-[",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-]",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60--",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-L",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-s",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-k",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-c",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-z",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-n",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-v",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-m",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-h",
+      "from": "q60",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-d",
+      "from": "q60",
+      "to": "q61",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q60-b",
+      "from": "q60",
+      "to": "q61",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-[",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-]",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61--",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-L",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-s",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-k",
+      "from": "q61",
+      "to": "q62",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-c",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-z",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-n",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-v",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-m",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-h",
+      "from": "q61",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-d",
+      "from": "q61",
+      "to": "q61",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q61-b",
+      "from": "q61",
+      "to": "q61",
+      "symbol": "b",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-[",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "[",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-]",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "]",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62--",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "-",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-L",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "L",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-s",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "s",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-k",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "k",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-c",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "c",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-z",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "z",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-n",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "n",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-v",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "v",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-m",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "m",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-h",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "h",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-d",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "d",
+      "isEpsilon": false
+    },
+    {
+      "id": "q62-b",
+      "from": "q62",
+      "to": "q1",
+      "symbol": "b",
+      "isEpsilon": false
+    }
+  ]
+}
