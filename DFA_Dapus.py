@@ -181,6 +181,9 @@ def jalankan_dfa(teks: str) -> HasilCek:
         if tujuan == DEAD and masuk_dead is None:
             masuk_dead = i
         state = tujuan
+        # Ditolak di dead state: jejak berhenti di baris ini, tidak dilanjutkan.
+        if state == DEAD:
+            break
     return HasilCek(
         teks=teks,
         diterima=state in FINAL,

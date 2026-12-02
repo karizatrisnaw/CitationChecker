@@ -188,6 +188,9 @@ def jalankan_dfa(teks: str) -> HasilCek:
         if tujuan == DEAD and masuk_q1 is None:
             masuk_q1 = i
         state = tujuan
+        # Ditolak di dead state: jejak berhenti di baris ini, tidak dilanjutkan.
+        if state == DEAD:
+            break
     return HasilCek(
         teks=teks,
         diterima=state in FINAL,
@@ -201,8 +204,8 @@ def pecah_kalimat(teks: str) -> list[str]:
     """Pecah paragraf menjadi kalimat pada titik di LUAR kurung siku, dan pada baris baru.
 
     Titik di dalam kurung (misalnya Th. 1 atau Sec. 4.5) tidak memecah kalimat.
-    Titik yang mengakhiri kalimat tetap disimpan, supaya setiap potongan
-    diakhiri k (titik) sesuai regex.
+    Titik yang mengakhiri kalimat tetap disimpan. Potongan terakhir yang tidak
+    diakhiri titik TIDAK ditambah titik, sehingga akan ditolak DFA.
     """
     teks = teks.replace("\r\n", "\n").replace("\r", "\n")
     kalimat: list[str] = []
@@ -237,8 +240,6 @@ def pecah_kalimat(teks: str) -> list[str]:
             i += 1
         pot = "".join(cur).strip()
         if pot:
-            if not pot.endswith("."):
-                pot = pot + "."
             kalimat.append(pot)
     return kalimat
 

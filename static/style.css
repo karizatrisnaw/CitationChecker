@@ -255,17 +255,16 @@ button {
 .tabel-wrap {
   flex: 1;
   min-height: 0;
-  overflow: hidden;
+  overflow: auto;
   border: 1px solid var(--garis-lemah);
   border-radius: 10px;
   background: var(--area);
 }
 
-.tabel-wrap.scroll { overflow: auto; }
-
 .tabel-jejak {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   table-layout: fixed;
   background: var(--area);
 }
@@ -275,13 +274,31 @@ button {
   padding: 0 10px;
   height: 31px;
   text-align: left;
-  border: 1px solid #e2e8f0;
   font-size: 13px;
   color: #334155;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   background: var(--area);
+  background-clip: padding-box;
+  border: 0;
+  border-right: 1px solid var(--garis-lemah);
+  border-bottom: 1px solid var(--garis-lemah);
+}
+
+.tabel-jejak th:first-child,
+.tabel-jejak td:first-child {
+  width: 18%;
+}
+
+/* Bingkai luar sudah ada di .tabel-wrap; jangan dobel di tepi tabel. */
+.tabel-jejak th:last-child,
+.tabel-jejak td:last-child {
+  border-right: 0;
+}
+
+.tabel-jejak tbody tr:last-child td {
+  border-bottom: 0;
 }
 
 .tabel-jejak th {
@@ -289,16 +306,16 @@ button {
   position: sticky;
   top: 0;
   background: #fff;
+  background-clip: padding-box;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--teks-lembut);
-  z-index: 1;
+  z-index: 2;
+  /* Sticky sering menutupi border-bottom; bayangan dalam menahan garis itu. */
+  box-shadow: inset 0 -1px 0 var(--garis-lemah);
 }
-
-.tabel-jejak td:first-child,
-.tabel-jejak th:first-child { width: 18%; }
 
 .tabel-jejak tr.bagian td {
   background: #eef2f6;
@@ -310,14 +327,17 @@ button {
 
 .tabel-jejak tr.masuk-dead td {
   background: #f8d0d0;
+  background-clip: padding-box;
 }
 
 .tabel-jejak tr.akhir-ok td {
   background: #d8efe6;
+  background-clip: padding-box;
 }
 
 .tabel-jejak tr.akhir-bad td {
   background: #f8d0d0;
+  background-clip: padding-box;
 }
 
 .status-bar {

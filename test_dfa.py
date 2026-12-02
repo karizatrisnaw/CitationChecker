@@ -43,6 +43,20 @@ class TestSitasi(unittest.TestCase):
         h = jalankan_sitasi("Contoh [1]")
         self.assertFalse(h.diterima)
         self.assertEqual(h.state_akhir, "q6")
+        # Tidak masuk q1: jejak tetap lengkap, baris terakhir merah di UI.
+        self.assertIsNone(h.masuk_q1_pada)
+        self.assertEqual(len(h.jejak), len("Contoh [1]"))
+        self.assertEqual(h.jejak[-1].ke, "q6")
+
+    def test_sitasi_jejak_berhenti_di_dead(self):
+        h = jalankan_sitasi("Data [0].")
+        self.assertFalse(h.diterima)
+        self.assertEqual(h.state_akhir, "q1")
+        self.assertEqual(h.jejak[-1].ke, "q1")
+        self.assertEqual(h.jejak[-1].karakter, "0")
+        self.assertEqual(h.masuk_q1_pada, h.jejak[-1].langkah)
+        # Tidak ada langkah setelah masuk dead state.
+        self.assertEqual(len(h.jejak), h.masuk_q1_pada)
 
     def test_dua_sitasi(self):
         h = jalankan_sitasi("Menurut [1], [2].")
@@ -127,10 +141,12 @@ class TestDapusDFA(unittest.TestCase):
         )
         h = jalankan_dapus(teks)
         self.assertFalse(h.diterima)
+        self.assertEqual(h.state_akhir, "q1")
         langkah = h.jejak[h.masuk_dead_pada - 1]
         self.assertEqual(langkah.simbol, "n")
         self.assertEqual(langkah.dari, "q20")
         self.assertEqual(langkah.ke, "q1")
+        self.assertEqual(len(h.jejak), h.masuk_dead_pada)
 
     def test_nomor_nol_masuk_dead(self):
         h = jalankan_dapus(CONTOH_DAPUS.replace("[1]", "[0]"))
@@ -139,6 +155,8 @@ class TestDapusDFA(unittest.TestCase):
         langkah = h.jejak[h.masuk_dead_pada - 1]
         self.assertEqual(langkah.karakter, "0")
         self.assertEqual(langkah.ke, "q1")
+        self.assertEqual(h.jejak[-1].ke, "q1")
+        self.assertEqual(len(h.jejak), h.masuk_dead_pada)
 
     def test_check_dapus_dict(self):
         data = check_dapus(CONTOH_DAPUS)
@@ -203,6 +221,22 @@ class TestDapusAnd(unittest.TestCase):
         h = self._tolak("A. Jeno, and B. Sari,")
         langkah = h.jejak[h.masuk_dead_pada - 1]
         self.assertEqual((langkah.karakter, langkah.simbol), ("and", "z"))
+        self.assertEqual(h.state_akhir, "q1")
+        self.assertEqual(h.jejak[-1].ke, "q1")
+        self.assertEqual(len(h.jejak), h.masuk_dead_pada)
+
+    def test_api_jejak_dapus_berhenti_di_dead(self):
+        from app import app
+
+        app.config["TESTING"] = True
+        client = app.test_client()
+        teks = "[1] A. Jeno, and B. Sari, " + SISA_DAPUS
+        data = client.post("/api/dapus", json={"teks": teks}).get_json()
+        self.assertFalse(data["diterima"])
+        self.assertEqual(data["state_akhir"], "q1")
+        self.assertEqual(data["jejak"][-1]["ke"], "q1")
+        self.assertEqual(data["jejak"][-1]["karakter"], "and")
+        self.assertEqual(len(data["jejak"]), data["masuk_dead_pada"])
 
     def test_tiga_penulis_tanpa_and_ditolak(self):
         self._tolak("A. Jeno, B. Sari, C. Dewi,")
@@ -326,6 +360,25 @@ class TestFlaskApi(unittest.TestCase):
         data = res.get_json()
         self.assertTrue(data["hasil"][0]["diterima"])
         self.assertEqual(data["ringkasan"]["ditolak"], 0)
+
+    def test_api_sitasi_jejak_berhenti_di_dead(self):
+        res = self.client.post("/api/sitasi", json={"teks": "Data [0]."})
+        data = res.get_json()
+        item = data["hasil"][0]
+        self.assertFalse(item["diterima"])
+        self.assertEqual(item["state_akhir"], "q1")
+        self.assertEqual(item["jejak"][-1]["ke"], "q1")
+        self.assertEqual(item["jejak"][-1]["karakter"], "0")
+        self.assertEqual(len(item["jejak"]), item["masuk_q1_pada"])
+
+    def test_api_sitasi_jejak_penuh_jika_bukan_dead(self):
+        res = self.client.post("/api/sitasi", json={"teks": "Contoh [1]"})
+        data = res.get_json()
+        item = data["hasil"][0]
+        self.assertFalse(item["diterima"])
+        self.assertEqual(item["state_akhir"], "q6")
+        self.assertIsNone(item["masuk_q1_pada"])
+        self.assertEqual(len(item["jejak"]), len("Contoh [1]"))
 
     def test_api_sitasi_banyak(self):
         res = self.client.post(

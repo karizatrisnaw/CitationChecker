@@ -46,7 +46,7 @@ python test_dfa.py
 
 Teks sitasi yang berisi lebih dari satu kalimat dipecah pada titik di luar kurung siku. Status sitasi **Diterima** hanya jika semua kalimat diterima.
 
-Pada tabel jejak, baris terakhir diwarnai hijau jika diterima dan merah jika ditolak. Kalau DFA masuk *dead state* (q1), baris pertama yang masuk ke situ juga diwarnai merah.
+Pada tabel jejak, baris terakhir diwarnai hijau jika diterima dan merah jika ditolak. Kalau DFA masuk *dead state* (q1), penelusuran berhenti di baris itu (diwarnai merah) dan langkah berikutnya tidak ditampilkan. Jika ditolak tanpa masuk q1 (misalnya sitasi `Contoh [1]` berakhir di q6), jejak tetap lengkap dan baris terakhir merah.
 
 ## Pemetaan simbol sitasi
 
