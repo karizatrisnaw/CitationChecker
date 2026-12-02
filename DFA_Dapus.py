@@ -1,4 +1,4 @@
-"""DFA daftar pustaka (63 state minimal, penulis boleh digabung dengan "and").
+"""DFA daftar pustaka (63 state minimal, penulis boleh digabung dengan "and"/"dan").
 
 Transisi dimuat dari DFA_Dapus.json.
 Yang ditulis di modul ini hanya pemetaan teks nyata ke simbol alfabet DFA
@@ -24,11 +24,11 @@ KEYWORDS = (
     ("no", "m"),   # no.   -> m k
 )
 
-# Kata utuh "and" di bagian penulis menjadi simbol z, misalnya
-# "A. Jeno and B. Sari," atau "A. Jeno, B. Sari, and C. Dewi,".
-# Hanya dikenali SEBELUM tanda petik pertama, supaya "and" di judul
+# Kata utuh "and" atau "dan" di bagian penulis menjadi simbol z, misalnya
+# "A. Jeno and B. Sari," atau "A. Jeno, B. Sari, dan C. Dewi,".
+# Hanya dikenali SEBELUM tanda petik pertama, supaya "and"/"dan" di judul
 # atau nama jurnal (misalnya "Science and Technology") tetap huruf L.
-KATA_AND = ("and", "z")
+KATA_AND = (("and", "z"), ("dan", "z"))
 
 QUOTE_CHARS = set("\"“”„‟")
 HYPHEN_CHARS = set("-–—")  # hyphen, en dash, em dash
@@ -84,7 +84,7 @@ def tokenize(teks: str) -> list[tuple[str, Optional[str]]]:
     """Ubah teks daftar pustaka menjadi daftar (lexem, simbol).
 
     vol / pp / no (utuh, tanpa huruf di kiri atau kanan) menjadi v / h / m.
-    "and" utuh menjadi z, tetapi hanya di bagian penulis (sebelum tanda petik pertama).
+    "and" atau "dan" utuh menjadi z, tetapi hanya di bagian penulis (sebelum tanda petik pertama).
     Karakter lain dipetakan satu per satu.
     """
     if teks is None:
@@ -96,7 +96,7 @@ def tokenize(teks: str) -> list[tuple[str, Optional[str]]]:
         prev_bukan_huruf = (i == 0) or (not teks[i - 1].isalpha())
         terpasang = False
         if prev_bukan_huruf:
-            daftar = KEYWORDS if sudah_petik else KEYWORDS + (KATA_AND,)
+            daftar = KEYWORDS if sudah_petik else KEYWORDS + KATA_AND
             for kata, simbol in daftar:
                 L = len(kata)
                 if teks[i : i + L].lower() == kata:

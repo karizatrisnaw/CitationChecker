@@ -13,6 +13,7 @@ from DFA_Dapus import (
     tokenize,
 )
 from DFA_sitasi import jalankan_dfa as jalankan_sitasi, pecah_kalimat, check_text
+import DFA_sitasi
 
 CONTOH_DAPUS = (
     "[1] A. B. Jeno, “Sukses di Usia Muda,” Jurnal Kaya, "
@@ -36,17 +37,17 @@ class TestSitasi(unittest.TestCase):
     def test_contoh_diterima(self):
         h = jalankan_sitasi("Contoh [1].")
         self.assertTrue(h.diterima)
-        self.assertEqual(h.state_akhir, "q19")
+        self.assertEqual(h.state_akhir, "q22")
         self.assertIsNone(h.masuk_q1_pada)
 
     def test_tanpa_titik_ditolak(self):
         h = jalankan_sitasi("Contoh [1]")
         self.assertFalse(h.diterima)
-        self.assertEqual(h.state_akhir, "q6")
+        self.assertEqual(h.state_akhir, "q7")
         # Tidak masuk q1: jejak tetap lengkap, baris terakhir merah di UI.
         self.assertIsNone(h.masuk_q1_pada)
         self.assertEqual(len(h.jejak), len("Contoh [1]"))
-        self.assertEqual(h.jejak[-1].ke, "q6")
+        self.assertEqual(h.jejak[-1].ke, "q7")
 
     def test_sitasi_jejak_berhenti_di_dead(self):
         h = jalankan_sitasi("Data [0].")
@@ -336,6 +337,167 @@ class TestDapusAnd(unittest.TestCase):
             self.assertTrue(dfa_terima(b))
 
 
+SITASI_DITERIMA = [
+    "Contoh [1].",
+    "Smith and Brown [5].",
+    "Menurut [1] dan [2].",
+    "Smith, Brown [3].",
+    "Hal ini dibahas [4, Fig. 5-7].",
+    "Data [3, pp. 10-12].",
+    "Hasil [2, Tbl. 3].",
+    "Menurut Smith [4], sistem ini cepat.",
+    "Hal ini dijelaskan pada [4].",
+    "Smith [4] dan Brown [5] menjelaskan hal itu.",
+    "Data ini, menurut [2], sudah lengkap.",
+    "Penelitian [1, Fig. 3] dan [2, Eq. (5)] menunjukkan hasil itu.",
+    "Brown [4], [5].",
+    "in [3, pp. 5-10].",
+    "in [3, Ch. 2, pp. 5-10].",
+    "in [3, Sec. 4.5].",
+    "in [3, eq. (2)].",
+    "in [3, Appendix I].",
+    "Hasil [1], [10], [12].",
+]
+
+SITASI_DITOLAK = [
+    "[1] menjelaskan konsep ini.",             # sitasi di awal kalimat
+    "[1], [2], [3].",                          # hanya sitasi, tanpa kata sebelumnya
+    "[1].",                                    # sitasi di awal kalimat
+    "[1] menjelaskan bahwa sistem ini cepat.", # sitasi di awal kalimat
+    "Menurut Smith [4],sistem ini cepat.",
+    "Sistem ini cepat.",                       # tidak ada sitasi
+    "Menurut  [1].",                           # spasi ganda
+    "Menurut [1]",                             # tanpa titik akhir
+    "Menurut [0].",                            # nomor 0
+    "Menurut (Smith) [1].",                    # kurung di luar kurung siku
+    "Menurut[1].",                             # tanpa spasi sebelum [
+    "Smith et al. [4].",                       # titik pada 'al.' mengakhiri kalimat sebelum sitasi
+    "Smith et al.",                            # tanpa sitasi
+    "Menurut Smith [4],.",                     # koma lalu titik
+    "Menurut Smith [4] , sistem ini cepat.",   # spasi sebelum koma
+]
+
+
+class TestSitasiV2(unittest.TestCase):
+    """Sitasi di tengah atau akhir kalimat, minimal satu kata sebelum sitasi pertama (DFA minimal 23 state)."""
+
+    def test_diterima(self):
+        for t in SITASI_DITERIMA:
+            h = jalankan_sitasi(t)
+            self.assertTrue(h.diterima, (t, h.state_akhir))
+            self.assertEqual(h.state_akhir, "q22")
+
+    def test_ditolak(self):
+        for t in SITASI_DITOLAK:
+            self.assertFalse(jalankan_sitasi(t).diterima, t)
+
+    def test_dead_berhenti_awal(self):
+        # Tidak ada sitasi: masuk q1 tepat di titik akhir, jejak berhenti di situ.
+        h = jalankan_sitasi("Sistem ini cepat.")
+        self.assertEqual(h.state_akhir, "q1")
+        self.assertEqual(len(h.jejak), h.masuk_q1_pada)
+        self.assertEqual(h.jejak[-1].karakter, ".")
+        # Kurung di luar kurung siku: berhenti di '('.
+        h = jalankan_sitasi("Menurut (Smith) [1].")
+        self.assertEqual(h.jejak[-1].karakter, "(")
+        self.assertEqual(len(h.jejak), h.masuk_q1_pada)
+
+    def test_tanpa_simbol_e(self):
+        # Satu karakter = satu simbol; tidak ada token 'et al.'.
+        toks = DFA_sitasi.tokenize("Smith et al. [4].")
+        self.assertEqual([lex for lex, _ in toks], list("Smith et al. [4]."))
+        self.assertEqual("".join(sym for _, sym in toks), "LLLLLsLLsLLks[d]k")
+        self.assertNotIn("e", DFA_sitasi.ALPHABET)
+        self.assertFalse(hasattr(DFA_sitasi, "ET_AL"))
+
+    def test_pecah_di_setiap_titik_luar_kurung(self):
+        # Tanpa pengecualian et al.: titik pada 'al.' memecah kalimat.
+        self.assertEqual(pecah_kalimat("Smith et al. [4]."), ["Smith et al.", "[4]."])
+        # Titik di dalam kurung siku tetap tidak memecah.
+        self.assertEqual(pecah_kalimat("Lihat [3, Sec. 4.5]. Selesai [1]."), ["Lihat [3, Sec. 4.5].", "Selesai [1]."])
+
+    def test_paragraf_campur(self):
+        teks = "Contoh [1]. Sistem ini cepat. [1] menjelaskan konsep ini. Hal ini dijelaskan pada [4]."
+        data = check_text(teks)
+        self.assertEqual([h["diterima"] for h in data["hasil"]], [True, False, False, True])
+
+    def test_sitasi_awal_kalimat_ditolak(self):
+        for t in ["[1] menjelaskan konsep ini.", "[1], [2], [3].", "[1]."]:
+            h = jalankan_sitasi(t)
+            self.assertFalse(h.diterima, t)
+            # Ditolak pada karakter pertama '[' (q0 tidak punya transisi '[').
+            self.assertEqual(h.state_akhir, "q1")
+            self.assertEqual(len(h.jejak), 1)
+            self.assertEqual(h.masuk_q1_pada, 1)
+
+    def test_tabel_lengkap(self):
+        self.assertEqual(len(DFA_sitasi.STATES), 23)
+        self.assertEqual(DFA_sitasi.FINAL, {"q22"})
+        self.assertEqual(DFA_sitasi.DEAD, "q1")
+        self.assertEqual(DFA_sitasi.ALPHABET, ["L", "s", "[", "d", "b", "]", "c", "k", "-", "a", "j"])
+
+    def test_cek_silang_regex_teks(self):
+        import re
+
+        rx = re.compile(DFA_sitasi.REGEX_SETARA)
+        for t in SITASI_DITERIMA + SITASI_DITOLAK + ["Contoh [1].", "[1].", "Smith et al.", "[1], [2], [3]."]:
+            self.assertEqual(jalankan_sitasi(t).diterima, bool(rx.fullmatch(t)), t)
+
+    def test_cek_silang_regex_simbol(self):
+        import itertools
+        import random
+        import re
+
+        W = "LL*"
+        num = r"d[db]*(?:kd[db]*)*(?:-d[db]*)?"
+        inner = rf"d[db]*(?:csLL*k?s(?:{num}|LL*|ad[db]*j))*"
+        cit = rf"\[{inner}\]"
+        rx = re.compile(rf"(?:{W}c?s)+{cit}(?:c?s(?:{cit}|{W}))*k")
+        A = DFA_sitasi.ALPHABET
+
+        def terima(w):
+            q = DFA_sitasi.START
+            for ch in w:
+                q = DFA_sitasi.delta(q, ch)
+            return q in DFA_sitasi.FINAL
+
+        dasar = ["".join(s for _, s in DFA_sitasi.tokenize(t)) for t in SITASI_DITERIMA]
+        uji = set()
+        for n in range(4):
+            uji.update("".join(p) for p in itertools.product(A, repeat=n))
+        for b in dasar:
+            for i in range(len(b)):
+                uji.add(b[:i])
+                uji.add(b[:i] + b[i + 1:])
+                for ch in A:
+                    uji.add(b[:i] + ch + b[i + 1:])
+        rng = random.Random(3)
+        for _ in range(3000):
+            uji.add("".join(rng.choice(A) for _ in range(rng.randint(1, 30))))
+        self.assertEqual([w for w in uji if terima(w) != bool(rx.fullmatch(w))], [])
+
+
+class TestDapusDan(unittest.TestCase):
+    def test_dan_jadi_z(self):
+        self.assertEqual(tokenize("A. Jeno dan B. Sari")[8], ("dan", "z"))
+        self.assertEqual(tokenize("A. Jeno DAN B. Sari")[8], ("DAN", "z"))
+
+    def test_dua_penulis_dan(self):
+        self.assertTrue(jalankan_dapus("[1] A. B. Jeno dan C. Sari, " + SISA_DAPUS).diterima)
+
+    def test_tiga_penulis_dan(self):
+        self.assertTrue(jalankan_dapus("[1] A. Jeno, B. Sari, dan C. Dewi, " + SISA_DAPUS).diterima)
+
+    def test_dan_di_judul_dan_kata_lain_bukan_z(self):
+        teks = "[1] A. Danu, “Sukses dan Muda,” Jurnal Kaya dan Dunia, vol. 5, no. 2, pp. 10-15, 2026."
+        self.assertNotIn("z", [s for _, s in tokenize(teks)])
+        self.assertTrue(jalankan_dapus(teks).diterima)
+
+    def test_dan_aturan_ketat(self):
+        self.assertFalse(jalankan_dapus("[1] A. Jeno, dan B. Sari, " + SISA_DAPUS).diterima)
+        self.assertFalse(jalankan_dapus("[1] A. Jeno, B. Sari dan C. Dewi, " + SISA_DAPUS).diterima)
+
+
 class TestFlaskApi(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -376,7 +538,7 @@ class TestFlaskApi(unittest.TestCase):
         data = res.get_json()
         item = data["hasil"][0]
         self.assertFalse(item["diterima"])
-        self.assertEqual(item["state_akhir"], "q6")
+        self.assertEqual(item["state_akhir"], "q7")
         self.assertIsNone(item["masuk_q1_pada"])
         self.assertEqual(len(item["jejak"]), len("Contoh [1]"))
 
@@ -404,6 +566,16 @@ class TestFlaskApi(unittest.TestCase):
     def test_halaman_simbol_z(self):
         body = self.client.get("/").get_data(as_text=True)
         self.assertIn('<span class="badge">z</span>', body)
+        self.assertIn("Kata and/dan (antarpenulis)", body)
+        self.assertNotIn('<span class="badge">e</span>', body)
+        self.assertNotIn("et al", body)
+
+    def test_api_sitasi_tanpa_et_al(self):
+        res = self.client.post("/api/sitasi", json={"teks": "Menurut Smith [4], sistem ini cepat. Smith et al. [4]."})
+        data = res.get_json()
+        self.assertEqual([h["diterima"] for h in data["hasil"]], [True, False, False])
+        self.assertEqual(data["hasil"][1]["teks"], "Smith et al.")
+        self.assertEqual(data["hasil"][2]["teks"], "[4].")
 
     def test_api_dapus_lolos(self):
         res = self.client.post("/api/dapus", json={"teks": CONTOH_DAPUS_LOLOS})

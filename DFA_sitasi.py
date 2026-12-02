@@ -1,12 +1,15 @@
-"""DFA minimal 20 state untuk pemeriksa sitasi IEEE 2025.
+"""DFA minimal 23 state untuk pemeriksa sitasi IEEE (v2).
 
-Regex:
-LL*s[d(d+b)*(csLL*(k+ε)s(d(d+b)*(kd(d+b)*)*(ε+-d(d+b)*)+LL*+ad(d+b)*j))*]
-(cs[d(d+b)*(csLL*(k+ε)s(d(d+b)*(kd(d+b)*)*(ε+-d(d+b)*)+LL*+ad(d+b)*j))*])*k
+Sitasi tidak boleh di awal kalimat: minimal satu kata sebelum sitasi pertama.
+Sitasi boleh di tengah atau akhir kalimat, dan boleh lebih dari satu.
+
+Regex (INNER = isi kurung siku, sama seperti versi 20 state):
+(LL*(c+ε)s)(LL*(c+ε)s)*[INNER]((c+ε)s([INNER]+LL*))*k
+INNER = d(d+b)*(csLL*(k+ε)s(d(d+b)*(kd(d+b)*)*(ε+-d(d+b)*)+LL*+ad(d+b)*j))*
 
 DFA ini hasil minimisasi (table filling, disilang dengan Hopcroft)
-dari 66 state subset construction. Pemetaan karakter ke kelas simbol
-ada di SYMBOL_CHARS; ubah kamus itu saja jika definisi simbol berubah.
+dari 73 state subset construction. Pemetaan karakter ke kelas simbol
+ada di SYMBOL_CHARS.
 """
 
 from __future__ import annotations
@@ -61,42 +64,48 @@ SYMBOL_LEGEND = [
 _NUM = r"[1-9][0-9]*(?:\.[1-9][0-9]*)*(?:[-–][1-9][0-9]*)?"
 _CONTENT = rf"(?:{_NUM}|[A-Za-z]+|\([1-9][0-9]*\))"
 _INNER = rf"[1-9][0-9]*(?:, [A-Za-z]+\.? {_CONTENT})*"
-REGEX_SETARA = rf"[A-Za-z]+ \[{_INNER}\](?:, \[{_INNER}\])*\."
+_KATA = r"[A-Za-z]+"
+_SITASI = rf"\[{_INNER}\]"
+REGEX_SETARA = rf"(?:{_KATA},? )+{_SITASI}(?:,? (?:{_SITASI}|{_KATA}))*\."
 
 # ---------------------------------------------------------------------------
-# Tabel transisi DFA minimal (20 state)
+# Tabel transisi DFA minimal (23 state)
 # ---------------------------------------------------------------------------
 
 STATES = [
     "q0", "q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9",
     "q10", "q11", "q12", "q13", "q14", "q15", "q16", "q17", "q18", "q19",
+    "q20", "q21", "q22",
 ]
 START = "q0"
 DEAD = "q1"
-FINAL = {"q19"}
+FINAL = {"q22"}
 
 # Transisi yang tidak tercantum menuju q1. q1 punya self-loop untuk semua simbol.
 TRANSITIONS = {
     "q0": {"L": "q2"},
     "q1": {a: "q1" for a in ALPHABET},
-    "q2": {"L": "q2", "s": "q3"},
-    "q3": {"[": "q4"},
-    "q4": {"d": "q5"},
-    "q5": {"d": "q5", "b": "q5", "]": "q6", "c": "q7"},
-    "q6": {"c": "q8", "k": "q19"},
-    "q7": {"s": "q9"},
-    "q8": {"s": "q3"},
-    "q9": {"L": "q10"},
-    "q10": {"L": "q10", "s": "q11", "k": "q12"},
-    "q11": {"L": "q13", "d": "q14", "a": "q15"},
-    "q12": {"s": "q11"},
-    "q13": {"L": "q13", "]": "q6", "c": "q7"},
-    "q14": {"d": "q14", "b": "q14", "]": "q6", "c": "q7", "k": "q16", "-": "q4"},
-    "q15": {"d": "q17"},
-    "q16": {"d": "q14"},
-    "q17": {"d": "q17", "b": "q17", "j": "q18"},
-    "q18": {"]": "q6", "c": "q7"},
-    "q19": {},
+    "q2": {"L": "q2", "s": "q3", "c": "q4"},
+    "q3": {"L": "q2", "[": "q5"},
+    "q4": {"s": "q3"},
+    "q5": {"d": "q6"},
+    "q6": {"d": "q6", "b": "q6", "]": "q7", "c": "q8"},
+    "q7": {"s": "q9", "c": "q10", "k": "q22"},
+    "q8": {"s": "q11"},
+    "q9": {"L": "q12", "[": "q5"},
+    "q10": {"s": "q9"},
+    "q11": {"L": "q13"},
+    "q12": {"L": "q12", "s": "q9", "c": "q10", "k": "q22"},
+    "q13": {"L": "q13", "s": "q14", "k": "q15"},
+    "q14": {"L": "q16", "d": "q17", "a": "q18"},
+    "q15": {"s": "q14"},
+    "q16": {"L": "q16", "]": "q7", "c": "q8"},
+    "q17": {"d": "q17", "b": "q17", "]": "q7", "c": "q8", "k": "q19", "-": "q5"},
+    "q18": {"d": "q20"},
+    "q19": {"d": "q17"},
+    "q20": {"d": "q20", "b": "q20", "j": "q21"},
+    "q21": {"]": "q7", "c": "q8"},
+    "q22": {},
 }
 
 
@@ -114,6 +123,11 @@ def classify(ch: str) -> Optional[str]:
         if ch in chars:
             return symbol
     return None
+
+
+def tokenize(teks: str) -> list[tuple[str, Optional[str]]]:
+    """Ubah kalimat menjadi daftar (karakter, simbol). Satu karakter = satu simbol."""
+    return [(ch, classify(ch)) for ch in teks]
 
 
 def delta(state: str, symbol: Optional[str]) -> str:
@@ -172,8 +186,7 @@ def jalankan_dfa(teks: str) -> HasilCek:
     state = START
     jejak: list[LangkahJejak] = []
     masuk_q1 = None
-    for i, ch in enumerate(teks, start=1):
-        simbol = classify(ch)
+    for i, (ch, simbol) in enumerate(tokenize(teks), start=1):
         label = simbol if simbol is not None else "lain"
         tujuan = delta(state, simbol)
         jejak.append(

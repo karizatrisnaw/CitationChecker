@@ -2,7 +2,7 @@
 
 Aplikasi web untuk memeriksa sitasi dalam teks dan daftar pustaka, berdasarkan DFA.
 
-- Sitasi memakai DFA minimal 20 *state* (rancangan sendiri, IEEE 2025).
+- Sitasi memakai DFA minimal 23 *state* (rancangan sendiri, IEEE; sitasi di tengah atau akhir kalimat, tidak boleh di awal).
 - Daftar pustaka memakai DFA minimal 63 *state* (rancangan sendiri, penulis IEEE ketat dengan `and`), dimuat dari `DFA_Dapus.json`.
 
 ## Cara menjalankan (Windows)
@@ -35,7 +35,7 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 Untuk menjalankan tes:
 
 ```
-python test_dfa.py
+python -m unittest test_dfa
 ```
 
 ## Cara memakai
@@ -63,7 +63,33 @@ Pada tabel jejak, baris terakhir diwarnai hijau jika diterima dan merah jika dit
 | a | kurung buka ( |
 | j | kurung tutup ) |
 
-Contoh yang diterima: `Contoh [1].` dan `Menurut [1], [2].`
+Regex sitasi (INNER = isi kurung siku, sama seperti versi 20 *state*):
+
+```
+(LL*(c+ε)s)(LL*(c+ε)s)*[INNER]((c+ε)s([INNER]+LL*))*k
+INNER = d(d+b)*(csLL*(k+ε)s(d(d+b)*(kd(d+b)*)*(ε+-d(d+b)*)+LL*+ad(d+b)*j))*
+```
+
+Regex lengkap tanpa singkatan:
+
+```
+(LL*(c+ε)s)(LL*(c+ε)s)*[d(d+b)*(csLL*(k+ε)s(d(d+b)*(kd(d+b)*)*(ε+-d(d+b)*)+LL*+ad(d+b)*j))*]((c+ε)s([d(d+b)*(csLL*(k+ε)s(d(d+b)*(kd(d+b)*)*(ε+-d(d+b)*)+LL*+ad(d+b)*j))*]+LL*))*k
+```
+
+Kalimat = kata dipisah satu spasi, boleh koma setelah kata atau setelah `]`, minimal satu kata sebelum sitasi pertama (sitasi tidak boleh di awal kalimat), minimal satu sitasi, diakhiri titik.
+
+Contoh yang diterima:
+
+- `Menurut Smith [4], sistem ini cepat.`
+- `Hal ini dijelaskan pada [4].`
+- `Smith [4] dan Brown [5] menjelaskan hal itu.`
+- `Contoh [1].`, `Smith and Brown [5].`, `Menurut [1] dan [2].`, `Smith, Brown [3].`
+- `Hal ini dibahas [4, Fig. 5-7].`, `Data [3, pp. 10-12].`, `Hasil [2, Tbl. 3].`
+- `in [3, pp. 5-10].`, `in [3, eq. (2)].`, `Brown [4], [5].`
+
+Contoh yang ditolak: `[1] menjelaskan konsep ini.` dan `[1], [2], [3].` (sitasi di awal kalimat, belum ada kata sebelum `[`), `Sistem ini cepat.` (tanpa sitasi), `Menurut  [1].` (spasi ganda), `Menurut [1]` (tanpa titik), `Menurut [0].`, `Menurut (Smith) [1].` (kurung di luar kurung siku), `Smith et al. [4].` (titik pada `al.` mengakhiri kalimat sebelum sitasi; tidak ada simbol khusus untuk `et al.`).
+
+Pemecah kalimat memotong pada setiap titik di luar kurung siku (termasuk titik pada `et al.`), tetapi tidak memotong pada titik di dalam kurung siku.
 
 ## Pemetaan simbol daftar pustaka
 
@@ -85,9 +111,9 @@ Tokenizer mengubah teks nyata ke simbol itu, tanpa mengubah tabel transisi:
 | v | kata `vol` (lalu titik tetap `k`) |
 | m | kata `no` (lalu titik tetap `k`) |
 | h | kata `pp` (lalu titik tetap `k`) |
-| z | kata `and` di antara penulis |
+| z | kata `and` atau `dan` di antara penulis |
 
-`vol`, `no`, `pp`, dan `and` hanya dikenali sebagai kata utuh, jadi `Jeno` tidak terbaca sebagai `... m` dan `Sandra` tidak terbaca sebagai `z`. Huruf besar/kecil tidak dibedakan (`Vol.` sama dengan `vol.`). Kata `and` hanya menjadi `z` di bagian penulis (sebelum tanda petik pertama), jadi `and` di judul atau nama jurnal tetap huruf `L`.
+`vol`, `no`, `pp`, `and`, dan `dan` hanya dikenali sebagai kata utuh, jadi `Jeno` tidak terbaca sebagai `... m` dan `Sandra` tidak terbaca sebagai `z`. Huruf besar/kecil tidak dibedakan (`Vol.` sama dengan `vol.`). Kata `and`/`dan` hanya menjadi `z` di bagian penulis (sebelum tanda petik pertama), jadi `and`/`dan` di judul atau nama jurnal tetap huruf `L`. Contoh `A. Jeno dan B. Sari,` sama dengan `A. Jeno and B. Sari,`.
 
 Bentuk penulis yang diterima (IEEE ketat, tidak ada bentuk lain):
 
@@ -120,7 +146,7 @@ Hasilnya **Diterima**. Begitu juga dengan penulis `A. B. Jeno and C. Sari,` atau
 
 ## Isi folder
 
-- `DFA_sitasi.py` — DFA sitasi 20 *state*
+- `DFA_sitasi.py` — DFA sitasi 23 *state*
 - `DFA_Dapus.py` — tokenizer dan runner DFA daftar pustaka
 - `DFA_Dapus.json` — tabel transisi DFA daftar pustaka (63 *state*)
 - `app.py` — *backend* Flask (`/api/sitasi` dan `/api/dapus`)
