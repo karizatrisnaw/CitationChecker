@@ -1,10 +1,3 @@
-"""DFA daftar pustaka (63 state minimal, penulis boleh digabung dengan "and"/"dan").
-
-Transisi dimuat dari DFA_Dapus.json.
-Yang ditulis di modul ini hanya pemetaan teks nyata ke simbol alfabet DFA
-(tokenizer), lalu jejak langkah demi langkah.
-"""
-
 from __future__ import annotations
 
 import json
@@ -15,19 +8,12 @@ from typing import Optional
 
 JSON_PATH = Path(__file__).resolve().parent / "DFA_Dapus.json"
 
-# Kata kunci IEEE yang menjadi SATU simbol. Titik di belakangnya
-# tetap token terpisah (simbol k). Dicocokkan utuh (bukan di dalam kata),
-# tanpa membedakan huruf besar/kecil. Jadi "Jeno" tidak menjadi "... m".
 KEYWORDS = (
-    ("vol", "v"),  # vol.  -> v k
-    ("pp", "h"),   # pp.   -> h k
-    ("no", "m"),   # no.   -> m k
+    ("vol", "v"), 
+    ("pp", "h"),  
+    ("no", "m"),  
 )
 
-# Kata utuh "and" atau "dan" di bagian penulis menjadi simbol z, misalnya
-# "A. Jeno and B. Sari," atau "A. Jeno, B. Sari, dan C. Dewi,".
-# Hanya dikenali SEBELUM tanda petik pertama, supaya "and"/"dan" di judul
-# atau nama jurnal (misalnya "Science and Technology") tetap huruf L.
 KATA_AND = (("and", "z"), ("dan", "z"))
 
 QUOTE_CHARS = set("\"“”„‟")
@@ -181,7 +167,6 @@ def jalankan_dfa(teks: str) -> HasilCek:
         if tujuan == DEAD and masuk_dead is None:
             masuk_dead = i
         state = tujuan
-        # Ditolak di dead state: jejak berhenti di baris ini, tidak dilanjutkan.
         if state == DEAD:
             break
     return HasilCek(
@@ -197,7 +182,6 @@ def check_dapus(teks: str) -> dict:
     """Periksa satu teks daftar pustaka (tidak dipecah kalimat)."""
     if teks is None:
         teks = ""
-    # Hapus baris kosong di ujung; isi tetap apa adanya.
     teks = teks.replace("\r\n", "\n").replace("\r", "\n").strip("\n")
     hasil = jalankan_dfa(teks)
     return {

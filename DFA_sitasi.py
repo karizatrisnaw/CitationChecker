@@ -1,31 +1,8 @@
-"""DFA minimal 23 state untuk pemeriksa sitasi IEEE (v2).
-
-Sitasi tidak boleh di awal kalimat: minimal satu kata sebelum sitasi pertama.
-Sitasi boleh di tengah atau akhir kalimat, dan boleh lebih dari satu.
-
-Regex (INNER = isi kurung siku, sama seperti versi 20 state):
-(LL*(c+ε)s)(LL*(c+ε)s)*[INNER]((c+ε)s([INNER]+LL*))*k
-INNER = d(d+b)*(csLL*(k+ε)s(d(d+b)*(kd(d+b)*)*(ε+-d(d+b)*)+LL*+ad(d+b)*j))*
-
-DFA ini hasil minimisasi (table filling, disilang dengan Hopcroft)
-dari 73 state subset construction. Pemetaan karakter ke kelas simbol
-ada di SYMBOL_CHARS.
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass, field
 from typing import Optional
 
-# ---------------------------------------------------------------------------
-# Pemetaan simbol — ubah di sini saja
-# ---------------------------------------------------------------------------
-#   L = huruf a–z A–Z (termasuk huruf a dan j di dalam kata)
-#   d = angka 1–9, b = angka 0
-#   s = spasi, c = koma, k = titik
-#   '[' dan ']' literal
-#   '-' = hyphen, plus en dash '–' yang dipetakan ke simbol yang sama
-#   a = '(', j = ')'
 
 EN_DASH = "\u2013"
 
@@ -40,7 +17,6 @@ SYMBOL_CHARS = {
     "-": set("-" + EN_DASH),
     "a": set("("),
     "j": set(")"),
-    # "L" diuji terpisah: huruf ASCII a–z A–Z (lihat classify())
 }
 
 ALPHABET = ["L", "s", "[", "d", "b", "]", "c", "k", "-", "a", "j"]
@@ -59,18 +35,12 @@ SYMBOL_LEGEND = [
     ("j", "kurung tutup ())"),
 ]
 
-# Pola regex setara atas teks nyata (bukan string formal).
-# Dipakai untuk uji silang, bukan untuk menentukan diterima/ditolak.
 _NUM = r"[1-9][0-9]*(?:\.[1-9][0-9]*)*(?:[-–][1-9][0-9]*)?"
 _CONTENT = rf"(?:{_NUM}|[A-Za-z]+|\([1-9][0-9]*\))"
 _INNER = rf"[1-9][0-9]*(?:, [A-Za-z]+\.? {_CONTENT})*"
 _KATA = r"[A-Za-z]+"
 _SITASI = rf"\[{_INNER}\]"
 REGEX_SETARA = rf"(?:{_KATA},? )+{_SITASI}(?:,? (?:{_SITASI}|{_KATA}))*\."
-
-# ---------------------------------------------------------------------------
-# Tabel transisi DFA minimal (23 state)
-# ---------------------------------------------------------------------------
 
 STATES = [
     "q0", "q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9",
@@ -81,7 +51,6 @@ START = "q0"
 DEAD = "q1"
 FINAL = {"q22"}
 
-# Transisi yang tidak tercantum menuju q1. q1 punya self-loop untuk semua simbol.
 TRANSITIONS = {
     "q0": {"L": "q2"},
     "q1": {a: "q1" for a in ALPHABET},
@@ -110,11 +79,6 @@ TRANSITIONS = {
 
 
 def classify(ch: str) -> Optional[str]:
-    """Petakan satu karakter ke kelas simbol DFA, atau None jika bukan alfabet.
-
-    Huruf ASCII diuji lebih dulu, jadi 'a' dan 'j' di dalam kata tetap L,
-    bukan simbol a (kurung buka) atau j (kurung tutup).
-    """
     if len(ch) != 1:
         return None
     if ch.isascii() and ch.isalpha():
@@ -126,19 +90,16 @@ def classify(ch: str) -> Optional[str]:
 
 
 def tokenize(teks: str) -> list[tuple[str, Optional[str]]]:
-    """Ubah kalimat menjadi daftar (karakter, simbol). Satu karakter = satu simbol."""
     return [(ch, classify(ch)) for ch in teks]
 
 
 def delta(state: str, symbol: Optional[str]) -> str:
-    """Fungsi transisi δ. Simbol di luar alfabet, atau transisi tak terdefinisi, ke q1."""
     if symbol is None or symbol not in ALPHABET:
         return DEAD
     return TRANSITIONS.get(state, {}).get(symbol, DEAD)
 
 
 def transition_table() -> list[list[str]]:
-    """Tabel transisi lengkap (baris = state, kolom = simbol), termasuk ke q1."""
     rows = []
     for state in STATES:
         rows.append([delta(state, a) for a in ALPHABET])
@@ -182,7 +143,6 @@ class HasilCek:
 
 
 def jalankan_dfa(teks: str) -> HasilCek:
-    """Jalankan DFA pada seluruh string, kembalikan jejak langkah demi langkah."""
     state = START
     jejak: list[LangkahJejak] = []
     masuk_q1 = None
@@ -201,7 +161,6 @@ def jalankan_dfa(teks: str) -> HasilCek:
         if tujuan == DEAD and masuk_q1 is None:
             masuk_q1 = i
         state = tujuan
-        # Ditolak di dead state: jejak berhenti di baris ini, tidak dilanjutkan.
         if state == DEAD:
             break
     return HasilCek(
@@ -214,12 +173,6 @@ def jalankan_dfa(teks: str) -> HasilCek:
 
 
 def pecah_kalimat(teks: str) -> list[str]:
-    """Pecah paragraf menjadi kalimat pada titik di LUAR kurung siku, dan pada baris baru.
-
-    Titik di dalam kurung (misalnya Th. 1 atau Sec. 4.5) tidak memecah kalimat.
-    Titik yang mengakhiri kalimat tetap disimpan. Potongan terakhir yang tidak
-    diakhiri titik TIDAK ditambah titik, sehingga akan ditolak DFA.
-    """
     teks = teks.replace("\r\n", "\n").replace("\r", "\n")
     kalimat: list[str] = []
     for baris in teks.split("\n"):
@@ -258,7 +211,6 @@ def pecah_kalimat(teks: str) -> list[str]:
 
 
 def check_text(teks: str, mode: str = "kalimat") -> dict:
-    """Periksa teks. Aplikasi selalu memakai mode='kalimat'."""
     if teks is None:
         teks = ""
     teks = teks.replace("\r\n", "\n").replace("\r", "\n")

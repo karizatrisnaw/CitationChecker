@@ -1,5 +1,3 @@
-"""Aplikasi Flask IEEE Citation Checker (sitasi + daftar pustaka)."""
-
 from flask import Flask, jsonify, render_template, request
 
 from DFA_Dapus import check_dapus
@@ -21,7 +19,6 @@ def api_sitasi():
     teks = data.get("teks", "")
     if not isinstance(teks, str):
         teks = str(teks)
-    # Selalu pecah per kalimat, lalu jejak tiap kalimat.
     return jsonify(check_sitasi(teks, mode="kalimat"))
 
 
